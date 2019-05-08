@@ -1,4 +1,4 @@
-# Componets of DOL
+# Componets of DOL 
 This page describes the individual components of DOL, their epics, statuses and design documentation. 
 
 We have split the development into three main chunks in the following order SOCRATES, PLATO and ARISTOTLE. These chunks are further split down into individual sprints which currently have the length of two weeks where the epics are implemented.
@@ -477,7 +477,7 @@ explains the benefits DOL can bring to me and my site/app
 **Notes**:
 
 
-## Open API
+## [Open API](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenAPI)
 ### To Be Completed By Stage: SOCRATES
 * * *
 **Quick Description**: The heart of Open Learning. Knows the Learning Architecture and topic map. Easy to get data in and out in JSON, HTML and RSS returns
