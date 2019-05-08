@@ -1,7 +1,9 @@
 # Componets of DOL
-This page describes the individual components of DOL, their cards, statuses and design documentation. 
+This page describes the individual components of DOL, their epics, statuses and design documentation. 
 
-We have split the development into three main chunks in the following order SOCRATES, PLATO and ARISTOTLE. These chunks are further split down into individual sprints which currently have the length of two weeks. 
+We have split the development into three main chunks in the following order SOCRATES, PLATO and ARISTOTLE. These chunks are further split down into individual sprints which currently have the length of two weeks where the epics are implemented.
+
+Note that the stages listed here is the stage at which the component will be fully implemented and all the epics addressed 
 
 ## OpenTranscript
 ### To be Completed By Stage: PLATO
