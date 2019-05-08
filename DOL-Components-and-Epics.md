@@ -5,7 +5,7 @@ We have split the development into three main chunks in the following order SOCR
 
 Note that the stages listed here is the stage at which the component will be fully implemented and all the epics addressed 
 
-## OpenTranscript
+## [OpenTranscript](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenTranscript)
 ### To be Completed By Stage: PLATO
 * * *
 **Quick Description** : How users track the content that they viewed.
@@ -60,7 +60,7 @@ Note that the stages listed here is the stage at which the component will be ful
 **Notes**:
 
 
-## Open Hosts
+## [Open Hosts](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenHosts)
 ### To Be Completed By Stage: SOCRATES
 * * *
 **Quick Description**: Low code and easy embedding of content into any 3rd party site
@@ -112,7 +112,7 @@ Note that the stages listed here is the stage at which the component will be ful
 **Notes**: Spit out HTML, RSS, XML, JSON ect 
 
 
-## Open Content
+## [Open Content](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenContent)
 ### To Be Completed By Stage: PLATO
 * * *
 **Quick Description**: Fb/Tw style page button that allows partners to automatically connects content DOL and write to the registry
@@ -164,7 +164,7 @@ Note that the stages listed here is the stage at which the component will be ful
 **Notes**:
 
 
-## Open Builder
+## [Open Builder](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenBuilders)
 ### To Be Completed By Stage: PLATO
 * * *
 **Quick Description**: The Documentation for OpenAPI and OpenContent with clear code examples that will allow 
@@ -217,7 +217,7 @@ developers to be able to easily create their own sites based on OpenAPI
 **Notes**:
 
 
-## Open Directory
+## [Open Directory](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenDirectory)
 ### To Be Completed By Stage: ARISTOTLE
 * * *
 **Quick Description**: Showcase of partner sites such as Busrides. Dircetory of DOL content and partner sites
@@ -287,7 +287,7 @@ explains the benefits DOL can bring to me and my site/app
 **Notes**:
 
 
-## Student Card
+## [Student Card](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/StudentCard)
 ### To Be Completed By Stage: ARISTOTLE
 * * *
 **Quick Description**: Authentication for DOl and used to track learning and associate with learner
@@ -373,7 +373,7 @@ explains the benefits DOL can bring to me and my site/app
 **Notes**
 
 
-## Open Registry
+## [Open Registry](https://github.com/DIS-SIN/DigitalOpenLearning/tree/master/OpenRegistry)
 ### To Be Completed By Stage: ARISTOTLE
 * * *
 **Quick Description**: Authentication for DOl and used to track learning and associate with learner
