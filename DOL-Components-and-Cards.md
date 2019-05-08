@@ -20,6 +20,7 @@
 
 **Notes:**
 
+
 ### Card A014:
 #### To Be Completed By Sprint: 
 **Date** : 23/04/19
@@ -35,6 +36,7 @@
 **Assignees**: None
 
 **Notes**:
+
 
 ### Card A015
 #### To Be Completed By Sprint: 
@@ -53,6 +55,7 @@
 
 **Notes**:
 
+
 ## Open Hosts
 ### To Be Completed By Stage: SOCRATES
 * * *
@@ -70,6 +73,7 @@
 
 **Wireframe**: Yes, Needs to be fleshed Out
 
+
 ### Card A006:
 #### To Be Completed By Sprint: 1
 **Date** : 23/04/19
@@ -86,6 +90,7 @@
 
 **Notes**: 
 
+
 ### Card A007:
 #### To Be Completed By Sprint 
 **Date**: 23/04/19
@@ -101,6 +106,7 @@
 **Assignees**: None
 
 **Notes**: Spit out HTML, RSS, XML, JSON ect 
+
 
 ## Open Content
 ### To Be Completed By Stage: PLATO
@@ -119,6 +125,7 @@
 
 **Wireframe**: Not Applicable
 
+
 ### Card A012: 
 #### To Be Completed By Sprint 
 **Date** : 23/04/19
@@ -135,6 +142,7 @@
 
 **Notes**:
 
+
 ### Card A013:
 #### To Be Completed By Sprint 
 **Date** : 23/04/19
@@ -150,6 +158,7 @@
 **Assignees**: None
 
 **Notes**:
+
 
 ## Open Builder
 ### To Be Completed By Stage: PLATO
@@ -169,6 +178,7 @@ developers to be able to easily create their own sites based on OpenAPI
 
 **Wireframe**: No
 
+
 ### Card A017:
 #### To Be Completed By Sprint
 **Date** : 23/04/19
@@ -184,6 +194,7 @@ developers to be able to easily create their own sites based on OpenAPI
 **Assignees**: None
 
 **Notes**:
+
 
 ### Card A018:
 #### To Be Completed By Sprint
@@ -201,6 +212,7 @@ developers to be able to easily create their own sites based on OpenAPI
 
 **Notes**:
 
+
 ## Open Directory
 ### To Be Completed By Stage: ARISTOTLE
 * * *
@@ -217,6 +229,7 @@ developers to be able to easily create their own sites based on OpenAPI
 **Assignees**: None
 
 **Wireframe**: Needs to be fleshed out
+
 
 ### Card A019:
 #### To Be Completed By Sprint
@@ -252,6 +265,7 @@ explains the benefits DOL can bring to me and my site/app
 
 **Notes**:
 
+
 ### Card A021:
 #### To Be Completed By Sprint
 **Date** : 23/04/19
@@ -267,6 +281,7 @@ explains the benefits DOL can bring to me and my site/app
 **Assignees**: None
 
 **Notes**:
+
 
 ## Student Card
 ### To Be Completed By Stage: ARISTOTLE
@@ -285,6 +300,7 @@ explains the benefits DOL can bring to me and my site/app
 
 **Wireframe**: Needs to be fleshed out
 
+
 ### Card A008:
 #### To Be Completed By Sprint
 **Date** : 23/04/19
@@ -300,6 +316,7 @@ explains the benefits DOL can bring to me and my site/app
 **Assignees**: None
 
 **Notes**:
+
 
 ### Card A009:
 #### o Be Completed By Sprint
@@ -317,6 +334,7 @@ explains the benefits DOL can bring to me and my site/app
 
 **Notes**:
 
+
 ### Card A010:
 #### o Be Completed By Sprint
 **Date** : 23/04/19
@@ -332,6 +350,7 @@ explains the benefits DOL can bring to me and my site/app
 **Assignees**: None
 
 **Notes**:
+
 
 ### Card A011
 #### To Be Completed By Sprint
@@ -402,6 +421,7 @@ explains the benefits DOL can bring to me and my site/app
 
 **Notes**:
 
+
 ### Card A003:
 #### To Be Completed By Sprint 1
 **Date** : 23/04/19
@@ -417,6 +437,7 @@ explains the benefits DOL can bring to me and my site/app
 **Assignees**: Abdul
 
 **Notes**:
+
 
 ### Card A004:
 #### To Be Completed By Sprint 1
@@ -450,6 +471,7 @@ explains the benefits DOL can bring to me and my site/app
 **Assignees**: None
 
 **Notes**:
+
 
 ## Open API
 ### To Be Completed By Stage: SOCRATES
